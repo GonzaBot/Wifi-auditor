@@ -2,7 +2,6 @@
 
 **Enterprise-Grade Wireless Network Security Assessment Platform**
 
-[![License: Commercial](https://img.shields.io/badge/License-Commercial-blue)](LICENSE)
 [![Python: 3.8+](https://img.shields.io/badge/Python-3.8+-blue)](https://www.python.org/)
 [![Platforms: Windows, Linux, macOS](https://img.shields.io/badge/Platforms-Win%2C%20Linux%2C%20macOS-brightgreen)]()
 
